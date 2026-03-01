@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Gallery | Vibe Coding Event portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-logo">
+            <a href="#">Vibe Gallery</a>
+        </div>
+        <nav class="header-nav">
+            <a href="#">About</a>
+            <a href="#">Event</a>
+            <a href="#" class="btn-primary">Join Next</a>
+        </nav>
+    </header>
+
+    <div class="hero-section">
+        <h1>Vibe Coding Event portfolio</h1>
+        <p>バイブコーディングイベントで作成された素晴らしい参加者のサイトギャラリー</p>
+    </div>
+
+    <div class="filter-section">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="Web App">Web App</button>
+        <button class="filter-btn" data-filter="Portfolio">Portfolio</button>
+        <button class="filter-btn" data-filter="Landing Page">Landing Page</button>
+        <button class="filter-btn" data-filter="Blog">Blog</button>
+    </div>
+
+    <main class="gallery-container">
+        <div class="gallery-grid" id="gallery-grid">
+            <!-- JavaScript will render cards here -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Vibe Coding Event. Design inspired by SANKOU!</p>
+    </footer>
+
+    <!-- Data and Scripts -->
+    <script src="data/sites.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
